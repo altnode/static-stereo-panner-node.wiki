@@ -1,1 +1,1 @@
-Welcome to the static-stereo-panner-node wiki!
+![graph](https://github.com/altnode/static-stereo-panner-node/wiki/images/static-stereo-panner-node.png)
